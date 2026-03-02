@@ -24,7 +24,7 @@ In this project, we're trying to answer predetermined business questions while:
 
 ## Findings
 
-![Power BI report](/report/report.pdf)
+[![Report Preview](/report/report_preview.png)](/report/report.pdf)
 
 - A 4.57% late shipment rate indicates a measurable gap in delivery performance for logistical operations when evaluated against rigorous frameworks like Six Sigma.
 - Margaret Peacock led the sales team as the top revenue generator, contributing more than $200K to the company's top line.
